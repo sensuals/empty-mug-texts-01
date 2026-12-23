@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "It's 3 PM and I'm empty. You've checked your phone nine times "
-    "since lunch. Check the kettle once."
+    "3 PM, empty. You've looked inside me three times since lunch. "
+    "Refill me; coffee doesn't grow in there."
 )
 
 
